@@ -1,0 +1,21 @@
+[package]
+name = "pilotanimate-svg"
+description = "PilotAnimate SVG import: shapes, groups, transforms, styles, gradients, clip paths, masks and text into editable shapes, mask layers and text"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+repository.workspace = true
+
+[dependencies]
+pilotanimate-geom.workspace = true
+pilotanimate-doc.workspace = true
+pilotanimate-xml.workspace = true
+# SVG text (SVGZ, encodings, pre-parse limits) and path data, shared by the DeskPilot apps.
+craft-svg.workspace = true
+# Lays imported text out with the fonts on this computer (ADR 0012, ADR 0021).
+pilotanimate-text.workspace = true
+thiserror.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,46 @@
+[package]
+name = "pilotanimate-engine"
+description = "PilotAnimate L3: session, undo history, command registry and the .pilotanimate file format"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+repository.workspace = true
+
+[dependencies]
+pilotanimate-geom.workspace = true
+pilotanimate-doc.workspace = true
+pilotanimate-render.workspace = true
+pilotanimate-xfl.workspace = true
+# The Flash 8–CS4 era compound binary `.fla` (ADR 0120).
+pilotanimate-fla.workspace = true
+pilotanimate-svg.workspace = true
+pilotanimate-text.workspace = true
+pilotanimate-plugins.workspace = true
+craft-anicraft-format.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+rayon.workspace = true
+web-time.workspace = true
+craft-gif.workspace = true
+craft-image-codecs.workspace = true
+craft-apng-container.workspace = true
+craft-webp.workspace = true
+regex.workspace = true
+# CSV and TSV data tables (ADR 0118).
+craft-csv.workspace = true
+
+[dev-dependencies]
+pilotanimate-xml.workspace = true
+# Packs the XFL corpus into .fla archives in tests (ADR 0054; already in the tree through xfl).
+miniz_oxide = "0.8"
+# Plug-in test fixtures written in WebAssembly text (Apache-2.0 WITH LLVM-exception).
+wat = "1.228"
+
+# Runs tests/wasm.rs inside WebAssembly, in Node (ADR 0036; MIT OR Apache-2.0).
+[target.'cfg(target_arch = "wasm32")'.dev-dependencies]
+wasm-bindgen-test = "0.3"
+
+[lints]
+workspace = true

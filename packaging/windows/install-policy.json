@@ -1,0 +1,83 @@
+{
+  "id": "pilotanimate",
+  "name": "PilotAnimate",
+  "upgradeCode": "95D4D208-47EF-42CD-9127-28D9A7BA88A2",
+  "sources": [
+    "pilotanimate.wxs"
+  ],
+  "icon": "assets/app-icon/pilotanimate.ico",
+  "localization": [
+    "pilotanimate.en-us.wxl"
+  ],
+  "extensions": [
+    "UI",
+    "Util"
+  ],
+  "payloads": [
+    "pilotanimate-cli.exe",
+    "pilotanimate.exe"
+  ],
+  "registry": [
+    [
+      "-1",
+      "Software\\Classes\\Pilotanimate.Import\\shell\\open\\command",
+      "",
+      "\"[#PilotanimateExe]\" \"%1\""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\.fla\\OpenWithProgids",
+      "Pilotanimate.Import",
+      ""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\.xfl\\OpenWithProgids",
+      "Pilotanimate.Import",
+      ""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Applications\\pilotanimate.exe",
+      "FriendlyAppName",
+      "PilotAnimate"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Applications\\pilotanimate.exe\\shell\\open\\command",
+      "",
+      "\"[#PilotanimateExe]\" \"%1\""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Applications\\pilotanimate.exe\\SupportedTypes",
+      ".pilotanimate",
+      ""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Applications\\pilotanimate.exe\\SupportedTypes",
+      ".fla",
+      ""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Applications\\pilotanimate.exe\\SupportedTypes",
+      ".xfl",
+      ""
+    ],
+    [
+      "-1",
+      "Software\\Microsoft\\Windows\\CurrentVersion\\App Paths\\pilotanimate.exe",
+      "",
+      "[#PilotanimateExe]"
+    ],
+    [
+      "-1",
+      "Software\\PilotAnimate",
+      "InstallDir",
+      "[INSTALLFOLDER]"
+    ]
+  ],
+  "mode": "dualScope"
+}

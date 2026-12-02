@@ -1,0 +1,15 @@
+[package]
+name = "pilotanimate-plugin-stepped-ease"
+description = "Sample PilotAnimate ease plug-in: stepped eases, plain and smooth"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lib]
+# The rlib lets `cargo test` run the pure parts natively.
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+pilotanimate-plugin-sdk.workspace = true
+serde_json.workspace = true

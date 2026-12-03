@@ -2349,7 +2349,7 @@ fn scenes_play_in_order_edit_separately_and_survive_save_and_undo() {
 
 #[test]
 fn files_from_before_scenes_open_as_one_scene() {
-    let v2 = r#"{"format":"pilotanimate","version":2,"paths":["M0 0L5 0L5 5Z"],"document":{"timeline":{"layers":[{"id":1,"name":"Art","keyframes":[{"start":0,"duration":3,"elements":[{"id":2,"kind":{"Shape":{"path":0,"fill":{"Solid":{"r":1,"g":0,"b":0,"a":1}}}}}]}]}]},"next_id":3}}"#;
+    let v2 = r#"{"format":"anicraft","version":2,"paths":["M0 0L5 0L5 5Z"],"document":{"timeline":{"layers":[{"id":1,"name":"Art","keyframes":[{"start":0,"duration":3,"elements":[{"id":2,"kind":{"Shape":{"path":0,"fill":{"Solid":{"r":1,"g":0,"b":0,"a":1}}}}}]}]}]},"next_id":3}}"#;
     let d = crate::format::from_json(v2).unwrap();
     assert_eq!(d.scenes.len(), 1);
     assert_eq!(d.scenes[0].name, "Scene 1");

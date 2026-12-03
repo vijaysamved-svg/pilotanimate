@@ -393,7 +393,7 @@ mod tests {
         earlier_paths.reverse();
         assert_ne!(earlier_paths.as_slice(), paths.as_slice());
         let json = format!(
-            "{{\"format\":\"other\",\"format\":\"pilotanimate\",\"version\":99,\"version\":3,\"paths\":{},\"paths\":{},\"document\":{},\"ignored\":true}}",
+            "{{\"format\":\"other\",\"format\":\"anicraft\",\"version\":99,\"version\":3,\"paths\":{},\"paths\":{},\"document\":{},\"ignored\":true}}",
             serde_json::to_string(&earlier_paths).unwrap(),
             serde_json::to_string(paths).unwrap(),
             serde_json::to_string(&wire["document"]).unwrap(),
@@ -406,7 +406,7 @@ mod tests {
         let doc = sample::demo();
         let wire: serde_json::Value = serde_json::from_str(&to_json(&doc).unwrap()).unwrap();
         let later_document = serde_json::to_string(&wire["document"]).unwrap();
-        let json = format!("{{\n  \"format\":\"pilotanimate\",\n  \"version\":3,\n  \"document\":null,\n  \"document\":{later_document}\n}}");
+        let json = format!("{{\n  \"format\":\"anicraft\",\n  \"version\":3,\n  \"document\":null,\n  \"document\":{later_document}\n}}");
         let error = from_json(&json).err().map(|e| e.to_string()).unwrap_or_default();
         assert!(error.contains("not a valid .pilotanimate file: invalid type: null"), "{error}");
         assert!(error.contains("line 4"), "payload diagnostics keep source locations: {error}");
@@ -414,13 +414,13 @@ mod tests {
 
     #[test]
     fn absent_document_keeps_the_native_format_error() {
-        let error = from_json(r#"{"format":"pilotanimate","version":3}"#).err().map(|e| e.to_string()).unwrap_or_default();
+        let error = from_json(r#"{"format":"anicraft","version":3}"#).err().map(|e| e.to_string()).unwrap_or_default();
         assert!(error.contains("the file has no document"), "{error}");
     }
 
     #[test]
     fn version_1_files_still_load() {
-        let v1 = r#"{"format":"pilotanimate","version":1,"document":{"timeline":{"layers":[{"id":1,"name":"L","keyframes":[{"start":0,"duration":2,"elements":[
+        let v1 = r#"{"format":"anicraft","version":1,"document":{"timeline":{"layers":[{"id":1,"name":"L","keyframes":[{"start":0,"duration":2,"elements":[
             {"id":2,"kind":{"Shape":{"path":{"cmds":[{"MoveTo":{"x":0.0,"y":0.0}},{"LineTo":{"x":10.0,"y":0.0}},{"LineTo":{"x":10.0,"y":10.0}},"Close"]},"fill":{"Solid":{"r":1.0,"g":0.0,"b":0.0,"a":1.0}}}}}]}]}]},"next_id":3}}"#;
         let d = from_json(v1).unwrap();
         assert_eq!(d.frame_count(), 2);
@@ -429,23 +429,23 @@ mod tests {
 
     #[test]
     fn bad_path_references_are_errors() {
-        let bad = r#"{"format":"pilotanimate","version":2,"paths":["M0 0L1 1Z"],"document":{"timeline":{"layers":[{"id":1,"name":"L","keyframes":[{"start":0,"duration":1,"elements":[
+        let bad = r#"{"format":"anicraft","version":2,"paths":["M0 0L1 1Z"],"document":{"timeline":{"layers":[{"id":1,"name":"L","keyframes":[{"start":0,"duration":1,"elements":[
             {"id":2,"kind":{"Shape":{"path":7}}}]}]}]}}}"#;
         assert!(from_json(bad).is_err());
-        assert!(from_json(r#"{"format":"pilotanimate","version":2,"paths":["M0 0 Q"],"document":{}}"#).is_err());
+        assert!(from_json(r#"{"format":"anicraft","version":2,"paths":["M0 0 Q"],"document":{}}"#).is_err());
     }
 
     #[test]
     fn rejects_garbage_and_future_versions() {
         assert!(from_json("{").is_err());
         assert!(from_json(r#"{"format":"other","version":1,"document":{}}"#).is_err());
-        assert!(from_json(r#"{"format":"pilotanimate","version":99,"document":{}}"#).is_err());
+        assert!(from_json(r#"{"format":"anicraft","version":99,"document":{}}"#).is_err());
     }
 
     #[test]
     fn missing_fields_default() {
         let d = from_json(
-            r#"{"format":"pilotanimate","version":1,"document":{"stage":{"width":0,"height":50,"fps":-3,"background":{"r":2,"g":0,"b":0,"a":1}}}}"#,
+            r#"{"format":"anicraft","version":1,"document":{"stage":{"width":0,"height":50,"fps":-3,"background":{"r":2,"g":0,"b":0,"a":1}}}}"#,
         )
         .unwrap();
         assert_eq!(d.stage.width, 1);

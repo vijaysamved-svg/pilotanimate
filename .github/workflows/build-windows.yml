@@ -35,12 +35,12 @@ jobs:
       - uses: dtolnay/rust-toolchain@stable
       - uses: Swatinem/rust-cache@v2
       - name: Build
-        run: cargo build --release --locked -p pilotanimate
+        run: cargo build --release --locked -p pilotanimate -p pilotanimate-cli
       - name: Collect files
         shell: pwsh
         run: |
           New-Item -ItemType Directory -Force dist | Out-Null
-          Copy-Item target/release/pilotanimate.exe, LICENSE-MIT, LICENSE-APACHE, NOTICE, README.md dist/
+          Copy-Item target/release/pilotanimate.exe, target/release/pilotanimate-cli.exe, LICENSE-MIT, LICENSE-APACHE, NOTICE, README.md dist/
           if (Test-Path ATTRIBUTION.md) { Copy-Item ATTRIBUTION.md dist/ }
           if (Test-Path docs) { Copy-Item -Recurse docs dist/docs }
           Get-ChildItem dist | Format-Table Name, Length

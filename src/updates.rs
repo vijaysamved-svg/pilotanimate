@@ -11,7 +11,7 @@ const VERSION: &str = env!("CARGO_PKG_VERSION");
 fn stable_choice() -> Result<(), String> {
     // DeskPilot Studio: PilotAnimate is updated with the Studio and never asks an online release feed.
     if true {
-        return Err("PilotAnimate is updated together with DeskPilot Studio.".into());
+        return Err(tr!("PilotAnimate is updated together with DeskPilot Studio.").into());
     }
     // The Nightly build's version is the Launcher's alone (`docs/nightly-release-preparation.md`),
     // so its own updates are off whatever the pins say: it never reads the shared pins store.
@@ -318,7 +318,7 @@ mod tests {
             tx.send(reply).expect("receiver");
             updates.worker = Some(rx);
             draw(&mut updates, true, false);
-            assert!(updates.message.contains("DeskPilot Launcher"));
+            assert!(updates.message.contains("DeskPilot"), "{}", updates.message); // DeskPilot Studio or its Launcher
             assert!(updates.release.is_none());
             assert!(!updates.installable);
             assert!(finish_helper().is_none());

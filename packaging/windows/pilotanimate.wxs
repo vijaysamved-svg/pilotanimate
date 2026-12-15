@@ -18,9 +18,9 @@
          an .exe icon identifier (ICE50), even when the source is an ICO. -->
     <Icon Id="PilotanimateIcon.exe" SourceFile="$(var.IconPath)" />
     <Property Id="ARPPRODUCTICON" Value="PilotanimateIcon.exe" />
-    <Property Id="ARPURLINFOABOUT" Value="https://github.com/storytold/anicraft" />
-    <Property Id="ARPURLUPDATEINFO" Value="https://github.com/storytold/anicraft" />
-    <Property Id="ARPHELPLINK" Value="https://github.com/storytold/PilotAnimate/issues" />
+    <Property Id="ARPURLINFOABOUT" Value="https://github.com/vijaysamved-svg/pilotanimate" />
+    <Property Id="ARPURLUPDATEINFO" Value="https://github.com/vijaysamved-svg/pilotanimate" />
+    <Property Id="ARPHELPLINK" Value="https://github.com/vijaysamved-svg/pilotanimate/issues" />
 
     <StandardDirectory Id="ProgramFiles6432Folder">
       <Directory Id="CraftSuiteFolder" Name="DeskPilot">

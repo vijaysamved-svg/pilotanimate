@@ -12,7 +12,7 @@ text.
   their own copy of Flash 8.
 * **Source:** `pilotanimate tester no wave.zip`, attached to their
   [comment of 2026-11-24](https://github.com/storytold/anicraft/pull/478#issuecomment-7147201434)
-  on storytold/pilotanimate#478. The zip holds one file, `pilotanimate tester no wave.fla`, committed
+  on storytold/anicraft#478. The zip holds one file, `pilotanimate tester no wave.fla`, committed
   here unchanged under a new name.
   sha256 `e86ebf63d335f96ce69796f7a86b3cb60f65e1f8e41878a0a9ffc9a0410f2ff4`.
 * **Licence:** MIT. Their words in that comment: "All files I've sent in .FLA format are MIT

@@ -27,9 +27,9 @@
   <launchable type="desktop-id">com.deskpilot.pilotanimate.desktop</launchable>
   <icon type="stock">com.deskpilot.pilotanimate</icon>
   <!-- Only url types known to appstream 0.15 (Ubuntu 22.04, where release CI validates): no vcs-browser. -->
-  <url type="homepage">https://github.com/storytold/anicraft</url>
-  <url type="bugtracker">https://github.com/storytold/PilotAnimate/issues</url>
-  <url type="help">https://github.com/storytold/PilotAnimate</url>
+  <url type="homepage">https://github.com/vijaysamved-svg/pilotanimate</url>
+  <url type="bugtracker">https://github.com/vijaysamved-svg/pilotanimate/issues</url>
+  <url type="help">https://github.com/vijaysamved-svg/pilotanimate</url>
   <categories>
     <category>Graphics</category>
     <category>2DGraphics</category>
@@ -45,7 +45,7 @@
   <screenshots>
     <screenshot type="default">
       <caption>The sample animation on the stage, with tweens on the timeline and the easing curve in Properties</caption>
-      <image>https://raw.githubusercontent.com/storytold/PilotAnimate/main/docs/images/shot-1-stage.png</image>
+      <image>https://raw.githubusercontent.com/vijaysamved-svg/pilotanimate/main/docs/images/shot-1-stage.png</image>
     </screenshot>
   </screenshots>
   <branding>

@@ -14,7 +14,7 @@ On macOS, press ⌘ where this guide says Ctrl, and ⌥ where it says Alt.
   added to your `PATH`, so call it by its full path or add the folder yourself.
 * **macOS**: it is inside the app at `PilotAnimate.app/Contents/MacOS/pilotanimate-cli`, and also a
   separate download, `pilotanimate-cli-<version>-macos-universal.zip`, on the
-  [releases page](https://github.com/storytold/PilotAnimate/releases).
+  [releases page](https://github.com/vijaysamved-svg/pilotanimate/releases).
 * **Linux**: the deb and rpm packages install it as `/usr/bin/pilotanimate-cli`; the tarball has it
   next to `pilotanimate`.
 
@@ -366,7 +366,7 @@ tools then act on the document in front of you: each edit shows at once and undo
 * Without `--control` nothing listens: remote control is off unless you start PilotAnimate this way.
 
 The full details are in
-[the MCP notes on GitHub](https://github.com/storytold/PilotAnimate/blob/main/docs/mcp.md).
+[the MCP notes on GitHub](https://github.com/vijaysamved-svg/pilotanimate/blob/main/docs/mcp.md).
 
 ## This guide as a web page
 

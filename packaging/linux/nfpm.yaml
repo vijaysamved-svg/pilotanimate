@@ -14,7 +14,7 @@ section: graphics
 priority: optional
 maintainer: ${PILOTANIMATE_MAINTAINER}
 vendor: upstream authors
-homepage: https://github.com/storytold/anicraft
+homepage: https://github.com/vijaysamved-svg/pilotanimate
 license: MIT OR Apache-2.0
 description: |-
   Open-source, native 2D animation studio.

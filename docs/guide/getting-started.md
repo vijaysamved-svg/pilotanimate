@@ -9,7 +9,7 @@ guide says plainly where something isn't there yet.
 ## Install PilotAnimate
 
 Download PilotAnimate from the
-[releases page on GitHub](https://github.com/storytold/PilotAnimate/releases). Each release
+[releases page on GitHub](https://github.com/vijaysamved-svg/pilotanimate/releases). Each release
 lists every build, with a `SHA256SUMS.txt` file so you can check what you downloaded.
 
 | System | What to download | How to install |

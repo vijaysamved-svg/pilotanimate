@@ -277,17 +277,17 @@ class TrustedSourcePreparation(unittest.TestCase):
         (_, guard), = job_conditions(jobs)
         self.assertFalse(literal_off(guard), "nightly-dispatch.yml must be enabled")
         for required in (
-            "require(os.environ.get('GITHUB_REPOSITORY') == 'storytold/pilotanimate'",
+            "require(os.environ.get('GITHUB_REPOSITORY') == 'vijaysamved-svg/pilotanimate'",
             "require(os.environ.get('GITHUB_EVENT_NAME') == 'workflow_run'",
             "require(event.get('action') == 'completed'",
-            "require(producer.get('head_repository', {}).get('full_name') == 'storytold/pilotanimate'",
+            "require(producer.get('head_repository', {}).get('full_name') == 'vijaysamved-svg/pilotanimate'",
             "require(producer.get('path') == '.github/workflows/nightly.yml'",
             "require(producer.get('head_branch') == 'main'",
             "require(producer.get('status') == 'completed' and producer.get('conclusion') == 'success'",
             "require(producer.get('event') == 'schedule'",
             "require(type(attempt) is int and attempt == 1",
             "'ref': 'refs/heads/" + SIGNER_BRANCH + "'",
-            "https://api.github.com/repos/storytold/pilotanimate/actions/workflows/nightly-sign.yml/dispatches",
+            "https://api.github.com/repos/vijaysamved-svg/pilotanimate/actions/workflows/nightly-sign.yml/dispatches",
         ):
             with self.subTest(required=required):
                 self.assertIn(required, source)
@@ -408,11 +408,11 @@ class NightlyEnabledCallers(unittest.TestCase):
     """Producer and signer run only in their exact context, for the reviewed manual actors."""
 
     GUARDS = {
-        "nightly.yml": "github.repository == 'storytold/pilotanimate' && github.ref == 'refs/heads/main' && "
+        "nightly.yml": "github.repository == 'vijaysamved-svg/pilotanimate' && github.ref == 'refs/heads/main' && "
                        "github.ref_type == 'branch' && (github.event_name == 'schedule' || "
                        "github.event_name == 'workflow_dispatch')",
-        "nightly-dispatch.yml": "github.repository == 'storytold/pilotanimate' && github.event_name == 'workflow_run'",
-        "nightly-sign.yml": "github.repository == 'storytold/pilotanimate' && github.event_name == 'workflow_dispatch' && "
+        "nightly-dispatch.yml": "github.repository == 'vijaysamved-svg/pilotanimate' && github.event_name == 'workflow_run'",
+        "nightly-sign.yml": "github.repository == 'vijaysamved-svg/pilotanimate' && github.event_name == 'workflow_dispatch' && "
                             "github.ref == 'refs/heads/" + SIGNER_BRANCH + "' && github.ref_type == 'branch'",
     }
 
@@ -469,7 +469,7 @@ class NightlyInstalledPolicy(unittest.TestCase):
                     "max_artifact_bytes", "platforms"}
         self.assertEqual(set(self.policy), expected)
         self.assertEqual(self.policy["schema"], "craft-nightly-release-policy/v3")
-        self.assertEqual(self.policy["repository"], "storytold/pilotanimate")
+        self.assertEqual(self.policy["repository"], "vijaysamved-svg/pilotanimate")
         self.assertEqual(self.policy["release_branch"], SIGNER_BRANCH, "the signer runs on its dedicated branch")
         # Both read from the GitHub API (the repository and nightly.yml's registration on main).
         for key in ("repository_id", "producer_workflow_id"):
@@ -505,7 +505,7 @@ class NightlyInstalledPolicy(unittest.TestCase):
         candidate = self.policy["candidate_policy"]
         self.assertEqual(set(candidate), {"schema", "epoch", "repository", "branch", "required_workflows", "sonar"})
         self.assertEqual(candidate["schema"], "craft-nightly-candidate-policy/v3")
-        self.assertEqual((candidate["repository"], candidate["branch"]), ("storytold/pilotanimate", "main"))
+        self.assertEqual((candidate["repository"], candidate["branch"]), ("vijaysamved-svg/pilotanimate", "main"))
         self.assertTrue(isinstance(candidate["epoch"], str) and 0 < len(candidate["epoch"]) <= 128)
         rows = candidate["required_workflows"]
         self.assertTrue(rows)

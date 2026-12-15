@@ -4,7 +4,7 @@ use craft_update::{App, Http, Paths, Platform, Release, Stop, self_update};
 use std::sync::mpsc::{Receiver, TryRecvError, channel};
 
 // i18n-exempt: stable release identity, not interface text.
-pub const APP: App = App::new("pilotanimate", "PilotAnimate", "Animation", "storytold/pilotanimate");
+pub const APP: App = App::new("pilotanimate", "PilotAnimate", "Animation", "vijaysamved-svg/pilotanimate");
 const VERSION: &str = env!("CARGO_PKG_VERSION");
 
 /// A pinned, nightly, or unknown launcher choice must never be replaced by a stable update.

@@ -351,7 +351,7 @@ still in English for now.
 Today PilotAnimate's interface is in English only. Translations come from the Craft family's shared
 translation catalogues, which don't have an PilotAnimate catalogue yet; Preferences says so when your
 build has no other languages. If you would like to translate PilotAnimate, open an issue on
-[GitHub](https://github.com/storytold/PilotAnimate/issues).
+[GitHub](https://github.com/vijaysamved-svg/pilotanimate/issues).
 
 To start in a language for one run, without saving it, use `pilotanimate --lang <code>` (for example
 `--lang de`), or `--lang auto` for the system language.

@@ -202,7 +202,7 @@ for itself: use File › New and File › Close.
 
 ## Reporting a bug
 
-Please report problems on [GitHub issues](https://github.com/storytold/PilotAnimate/issues). A good
+Please report problems on [GitHub issues](https://github.com/vijaysamved-svg/pilotanimate/issues). A good
 report has:
 
 * the version (**Help › About PilotAnimate**, or `pilotanimate-cli --version`) and your system;
@@ -217,7 +217,7 @@ Check for Updates…** tells you whether a newer version is out.
 ### Is PilotAnimate free?
 
 Yes. PilotAnimate is free and open source, for any use, including commercial work. Downloads are on
-the [releases page](https://github.com/storytold/PilotAnimate/releases).
+the [releases page](https://github.com/vijaysamved-svg/pilotanimate/releases).
 
 ### What is the licence?
 

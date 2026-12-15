@@ -58,8 +58,8 @@ The guide comes with PilotAnimate: **Help › User Guide** opens it in your web 
 without an internet connection. Search it from the field at the top of every page, or press
 **F1** in PilotAnimate to open it at the section for what you are working on; see
 [Using this guide](using-this-guide.md). You can also read it on
-[GitHub](https://github.com/storytold/PilotAnimate). Found a mistake or something missing? Please
-[open an issue](https://github.com/storytold/PilotAnimate/issues).
+[GitHub](https://github.com/vijaysamved-svg/pilotanimate). Found a mistake or something missing? Please
+[open an issue](https://github.com/vijaysamved-svg/pilotanimate/issues).
 
 PilotAnimate is not affiliated with or endorsed by Adobe. Adobe and Animate are trademarks of Adobe;
 they are named here only to describe what PilotAnimate can work with.

@@ -3,6 +3,10 @@
 <h1 align="center">PilotAnimate</h1>
 <p align="center"><b>2D animation: frame-by-frame drawing, timeline, onion skin and export.</b><br>Part of <b>DeskPilot Studio</b>, the one dashboard for every creative and office tool.</p>
 
+<p align="center"><img src="docs/deskpilot/screenshot.png" alt="PilotAnimate running on Windows" width="900"></p>
+
+*PilotAnimate built from this repository and running on Windows (our own screenshot).*
+
 ## What it is
 
 PilotAnimate is one of the engines of **DeskPilot Studio**. In the Studio it backs the **Motion (2D animation)** editor: the Studio's

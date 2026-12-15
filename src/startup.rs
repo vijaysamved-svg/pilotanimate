@@ -59,6 +59,12 @@ impl Attempt {
             WindowBackend::Vulkan => setup.instance_descriptor.backends = wgpu::Backends::VULKAN,
             WindowBackend::Dx12 => setup.instance_descriptor.backends = wgpu::Backends::DX12,
             WindowBackend::Metal => setup.instance_descriptor.backends = wgpu::Backends::METAL,
+            // Automatic on Windows is DirectX 12, the system's own interface. Letting wgpu look
+            // at every interface loads the Vulkan driver too, and an older Intel one
+            // (igvk64.dll 31.0.101.2111, HD Graphics 520) crashes the process while it is asked
+            // for its adapters, so the very first start closed without a window. Vulkan is still
+            // there for whoever picks it in Preferences › Stage › Window graphics.
+            WindowBackend::Auto if cfg!(windows) => setup.instance_descriptor.backends = wgpu::Backends::DX12,
             WindowBackend::Auto | WindowBackend::OpenGl => {}
         }
         if self.low_power {
@@ -481,7 +487,11 @@ mod tests {
         assert_eq!(setup(Attempt { backend: Dx12, low_power: true }), (eframe::Renderer::Wgpu, Some((wgpu::Backends::DX12, wgpu::PowerPreference::LowPower))));
         assert_eq!(setup(Attempt { backend: Vulkan, low_power: false }).1.map(|w| w.0), Some(wgpu::Backends::VULKAN));
         assert_eq!(setup(Attempt { backend: Metal, low_power: false }).1.map(|w| w.0), Some(wgpu::Backends::METAL));
-        assert_eq!(setup(Attempt { backend: Auto, low_power: false }).0, eframe::Renderer::Wgpu);
+        let auto = setup(Attempt { backend: Auto, low_power: false });
+        assert_eq!(auto.0, eframe::Renderer::Wgpu);
+        if cfg!(windows) {
+            assert_eq!(auto.1.map(|w| w.0), Some(wgpu::Backends::DX12), "Automatic on Windows does not load the Vulkan driver");
+        }
         assert_eq!(Attempt { backend: OpenGl, low_power: true }.label(), "OpenGL", "OpenGL has no GPU choice");
     }
 

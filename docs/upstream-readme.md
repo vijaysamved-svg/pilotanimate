@@ -53,9 +53,6 @@ logos have been removed; nothing here is made, sponsored or endorsed by the ArtC
   <br><sub><b>The sample animation</b>: stage, tools, timeline with classic tweens, and Properties with the easing curve · <code>cargo run</code></sub>
 </p>
 
-> [!NOTE]
-> **DeskPilot is a community of artists from all walks of life.** Painters, animators, filmmakers,
-> illustrators, game makers &mdash; if you make things, you're one of us. **[Come say hi on Discord](https://github.com/storytold).**
 
 <p align="center">
   <a href="#a-look-around">A look around</a> ·
@@ -303,26 +300,6 @@ stand on its own.
 And [**DeskPilot**](https://github.com/storytold) itself, our AI image and video studio for artists who want real control.
 
 <br>
-
-<p align="center">
-  <a href="https://github.com/storytold"></a>
-</p>
-
-<h3 align="center">Come make things with us</h3>
-
-<p align="center">
-  Our Discord is where artists of every kind hang out: people who paint, shoot, draw, cut film,
-  set type, and people still figuring out what they like to make. Share what you're working on,
-  ask for help, tell us what's broken, or tell us what you wish these tools could do.
-  Whatever your medium and however long you've been at it, you're welcome here.
-</p>
-
-<p align="center">
-  <a href="https://github.com/storytold"><b>discord.gg/deskpilot</b></a> ·
-  <a href="https://github.com/storytold">github.com/storytold</a> ·
-  <a href="https://github.com/storytold">The DeskPilot apps</a> ·
-  <a href="https://github.com/storytold/anicraft">PilotAnimate</a>
-</p>
 
 ## Star history
 

@@ -199,10 +199,6 @@ impl Languages {
         if let Some(second) = tags.get(1) {
             candidates.push(format!("{lang}-{second}"));
         }
-        if lang == "zh" {
-            let traditional = tags.iter().any(|t| matches!(*t, "hant" | "tw" | "hk" | "mo"));
-            candidates.push(if traditional { "zh-hant".into() } else { "zh-hans".into() });
-        }
         candidates.push(lang.to_string());
         // The pseudo-locale is never the system's.
         candidates.iter().filter_map(|c| self.find(c)).find(|i| self.get(*i).code != PSEUDO)

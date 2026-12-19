@@ -254,6 +254,10 @@ fn i18n_locales(dir: &Path) -> Result<Vec<I18nEntry>, String> {
     let mut wanted: Vec<String> = Vec::new();
     for path in list.flatten().map(|e| e.path()) {
         let Some(locale) = path.file_name().and_then(|n| n.to_str()).map(str::to_ascii_lowercase) else { continue };
+        // Japanese and Chinese are not interface languages of this build: their catalogs stay out.
+        if matches!(locale.split(['-', '_']).next(), Some("ja" | "zh")) {
+            continue;
+        }
         if !path.join(APP_CATALOG).is_file() {
             continue;
         }

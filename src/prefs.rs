@@ -378,7 +378,7 @@ impl Prefs {
                 *f = FontChoice::Bundled;
             }
         }
-        // A locale code is short ASCII (`sr-latn`, `zh-hant`); anything else follows the system.
+        // A locale code is short ASCII (`sr-latn`, `pt-br`); anything else follows the system.
         let lang = self.language.trim().to_ascii_lowercase();
         self.language = if lang.is_empty() || lang.len() > 35 || !lang.chars().all(|c| c.is_ascii_alphanumeric() || c == '-' || c == '_') { crate::i18n::AUTO.to_string() } else { lang };
         self.shortcuts = crate::keymap::sanitize(std::mem::take(&mut self.shortcuts));

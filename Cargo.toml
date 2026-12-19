@@ -15,9 +15,9 @@ repository = "https://github.com/vijaysamved-svg/pilotanimate"
 rust-version = "1.95"
 
 [workspace.dependencies]
-craft-video = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "9a606c4190faf64bef69284e09d71bc4590cfabf", default-features = false, features = ["screen-video"] }
-craft-palette = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "d5f39271f768cf19ff7fdce6330aad94bcc61388" }
-craft-lottie = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "1862b8be41e0adfefd70a643e8b142e3ec8613f4" }
+craft-video = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "29e7e4b0da901cb87685c5e198e6bd81a2c25dff", default-features = false, features = ["screen-video"] }
+craft-palette = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "46733834c29e16fbec73fc47d2b8eaef849f729b" }
+craft-lottie = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "4f0921a0345f0de4af13cda7bd8278550d672537" }
 pilotanimate-geom = { path = "crates/geom" }
 pilotanimate-doc = { path = "crates/doc" }
 pilotanimate-render = { path = "crates/render" }
@@ -32,27 +32,27 @@ pilotanimate-plugins = { path = "crates/plugins" }
 pilotanimate-audio = { path = "crates/audio" }
 pilotanimate-gpu = { path = "crates/gpu" }
 pilotanimate-guide = { path = "crates/guide" }
-craft-anicraft-format = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "c98079a8f96d80dd331995648c76657eb045564c" }
-craft-svg = { version = "0.1.0", git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "8b023862293f368b3a04e343cc65844c50e7c639", default-features = false }
-craft-mime = { version = "0.1.0", git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "19a31284c3b901558998d2611b945a0141718f0a" }
-craft-html = { version = "0.1.0", git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "19a31284c3b901558998d2611b945a0141718f0a", default-features = false }
-craft-audio = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "1e364618d3b954447a34dcf47dc8816098f2dde0", default-features = false, features = ["decode", "pcm-encode"] }
-craft-gif = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "19a31284c3b901558998d2611b945a0141718f0a" }
+craft-anicraft-format = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "4ffb89ef9861cc90c987a0ebdb3f0e70ff3dbcec" }
+craft-svg = { version = "0.1.0", git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "0a20b7f8e30d96d12278cca12de3b92121f237e5", default-features = false }
+craft-mime = { version = "0.1.0", git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "d554b1503855aafe909f8dfdf76c1bded436fd9a" }
+craft-html = { version = "0.1.0", git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "d554b1503855aafe909f8dfdf76c1bded436fd9a", default-features = false }
+craft-audio = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "ef8b3bda5f2d76a16c37c0621604fbe972e3b747", default-features = false, features = ["decode", "pcm-encode"] }
+craft-gif = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "d554b1503855aafe909f8dfdf76c1bded436fd9a" }
 # Isolate the already-merged APNG container from the existing raster-codec pin.
-craft-apng-container = { package = "craft-image-codecs", version = "0.1.0", git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "6eec4e7b049ac5b9d94f65a3b7c59ad421d2968e", default-features = false }
-craft-image-codecs = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "19a31284c3b901558998d2611b945a0141718f0a" }
-craft-webp = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "2ec22e928a9f25516150128b1232a3e82930bbe3" }
-craft-xfl = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "513cb5f04229208f931ecfe55cae342ef6447601" }
+craft-apng-container = { package = "craft-image-codecs", version = "0.1.0", git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "618521a0b248b4698770d3b98c617d403649bc53", default-features = false }
+craft-image-codecs = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "d554b1503855aafe909f8dfdf76c1bded436fd9a" }
+craft-webp = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "340d4ea5e587f9a20e1924c6811b839e069319fa" }
+craft-xfl = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "466380e80d6c9ed34d78bb3453eaef5fc8e6dd26" }
 # Delimited text (CSV, TSV) for data tables (ADR 0118): encoding and delimiter detection and a
 # bounded record parser. The same reviewed commit as craft-mime and craft-gif.
-craft-csv = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "19a31284c3b901558998d2611b945a0141718f0a" }
-craft-xml = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "513cb5f04229208f931ecfe55cae342ef6447601" }
+craft-csv = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "d554b1503855aafe909f8dfdf76c1bded436fd9a" }
+craft-xml = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "466380e80d6c9ed34d78bb3453eaef5fc8e6dd26" }
 # The compound binary container ([MS-CFB]) of legacy Flash 8–CS4 .fla files (ADR 0120). The same
 # reviewed commit as craft-xfl and craft-xml.
-craft-cfb = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "513cb5f04229208f931ecfe55cae342ef6447601" }
+craft-cfb = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "466380e80d6c9ed34d78bb3453eaef5fc8e6dd26" }
 # The Unicode bidi algorithm (UAX #9) for text that mixes directions (ADR 0130): only the `bidi`
 # module, which brings unicode-bidi and unicode-bidi-mirroring (both MIT OR Apache-2.0).
-craft-text = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "19a31284c3b901558998d2611b945a0141718f0a", default-features = false, features = ["bidi"] }
+craft-text = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "d554b1503855aafe909f8dfdf76c1bded436fd9a", default-features = false, features = ["bidi"] }
 # The GPU stage (ADR 0019) uses the wgpu that eframe's egui-wgpu brings, with the same
 # (default) features, so the tree keeps one wgpu build.
 wgpu = "30"
@@ -141,8 +141,8 @@ pilotanimate-guide.workspace = true
 # The live control port and the tools it serves (ADR 0104): the same dispatcher as the
 # headless MCP server, so live and headless never drift.
 pilotanimate-cli = { path = "crates/cli" }
-craft-nightly = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "551a42b765aacfde85b4426d293262d2e3dbbf3f" }
-craft-update = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "f749c88715c4408cfd76889ba1f39e8a8774024a" }
+craft-nightly = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "37857a55b41db4a63cb934e4bda4da4ab94ff943" }
+craft-update = { git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "439f04331efea372d4866c4724719c9bbc461513" }
 
 eframe = { workspace = true, features = ["links"] }
 rfd.workspace = true

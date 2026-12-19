@@ -301,7 +301,7 @@ dependencies = [
  "pilotanimate-actions",
  "pilotanimate-audio",
  "pilotanimate-geom",
- "craft-image-codecs 0.1.0 (git+https://github.com/vijaysamved-svg/pilot-libs?rev=19a31284c3b901558998d2611b945a0141718f0a)",
+ "craft-image-codecs 0.1.0 (git+https://github.com/vijaysamved-svg/pilot-libs?rev=d554b1503855aafe909f8dfdf76c1bded436fd9a)",
  "craft-mime",
  "craft-palette",
  "serde",
@@ -324,8 +324,8 @@ dependencies = [
  "craft-anicraft-format",
  "craft-csv",
  "craft-gif",
- "craft-image-codecs 0.1.0 (git+https://github.com/vijaysamved-svg/pilot-libs?rev=6eec4e7b049ac5b9d94f65a3b7c59ad421d2968e)",
- "craft-image-codecs 0.1.0 (git+https://github.com/vijaysamved-svg/pilot-libs?rev=19a31284c3b901558998d2611b945a0141718f0a)",
+ "craft-image-codecs 0.1.0 (git+https://github.com/vijaysamved-svg/pilot-libs?rev=618521a0b248b4698770d3b98c617d403649bc53)",
+ "craft-image-codecs 0.1.0 (git+https://github.com/vijaysamved-svg/pilot-libs?rev=d554b1503855aafe909f8dfdf76c1bded436fd9a)",
  "craft-webp",
  "miniz_oxide 0.8.9",
  "rayon",
@@ -349,7 +349,7 @@ dependencies = [
  "pilotanimate-xml",
  "craft-cfb",
  "craft-xfl",
- "craft-xml 0.1.0 (git+https://github.com/vijaysamved-svg/pilot-libs?rev=513cb5f04229208f931ecfe55cae342ef6447601)",
+ "craft-xml 0.1.0 (git+https://github.com/vijaysamved-svg/pilot-libs?rev=466380e80d6c9ed34d78bb3453eaef5fc8e6dd26)",
  "thiserror 2.0.21",
 ]
 
@@ -415,7 +415,7 @@ dependencies = [
  "pilotanimate-geom",
  "boa_engine",
  "craft-html",
- "craft-image-codecs 0.1.0 (git+https://github.com/vijaysamved-svg/pilot-libs?rev=19a31284c3b901558998d2611b945a0141718f0a)",
+ "craft-image-codecs 0.1.0 (git+https://github.com/vijaysamved-svg/pilot-libs?rev=d554b1503855aafe909f8dfdf76c1bded436fd9a)",
  "craft-lottie",
  "craft-svg",
  "rayon",
@@ -455,7 +455,7 @@ dependencies = [
  "pilotanimate-geom",
  "pilotanimate-text",
  "pilotanimate-xml",
- "craft-image-codecs 0.1.0 (git+https://github.com/vijaysamved-svg/pilot-libs?rev=19a31284c3b901558998d2611b945a0141718f0a)",
+ "craft-image-codecs 0.1.0 (git+https://github.com/vijaysamved-svg/pilot-libs?rev=d554b1503855aafe909f8dfdf76c1bded436fd9a)",
  "craft-video",
  "craft-xfl",
  "miniz_oxide 0.8.9",
@@ -468,7 +468,7 @@ name = "pilotanimate-xml"
 version = "0.3.0"
 dependencies = [
  "craft-xfl",
- "craft-xml 0.1.0 (git+https://github.com/vijaysamved-svg/pilot-libs?rev=513cb5f04229208f931ecfe55cae342ef6447601)",
+ "craft-xml 0.1.0 (git+https://github.com/vijaysamved-svg/pilot-libs?rev=466380e80d6c9ed34d78bb3453eaef5fc8e6dd26)",
  "thiserror 2.0.21",
 ]
 
@@ -1343,7 +1343,7 @@ dependencies = [
 [[package]]
 name = "craft-anicraft-format"
 version = "0.1.0"
-source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=c98079a8f96d80dd331995648c76657eb045564c#c98079a8f96d80dd331995648c76657eb045564c"
+source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=4ffb89ef9861cc90c987a0ebdb3f0e70ff3dbcec#4ffb89ef9861cc90c987a0ebdb3f0e70ff3dbcec"
 dependencies = [
  "serde",
  "serde_json",
@@ -1352,10 +1352,10 @@ dependencies = [
 [[package]]
 name = "craft-audio"
 version = "0.1.0"
-source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=1e364618d3b954447a34dcf47dc8816098f2dde0#1e364618d3b954447a34dcf47dc8816098f2dde0"
+source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=ef8b3bda5f2d76a16c37c0621604fbe972e3b747#ef8b3bda5f2d76a16c37c0621604fbe972e3b747"
 dependencies = [
- "craft-media 0.1.0 (git+https://github.com/vijaysamved-svg/pilot-libs?rev=1e364618d3b954447a34dcf47dc8816098f2dde0)",
- "craft-xml 0.1.0 (git+https://github.com/vijaysamved-svg/pilot-libs?rev=1e364618d3b954447a34dcf47dc8816098f2dde0)",
+ "craft-media 0.1.0 (git+https://github.com/vijaysamved-svg/pilot-libs?rev=ef8b3bda5f2d76a16c37c0621604fbe972e3b747)",
+ "craft-xml 0.1.0 (git+https://github.com/vijaysamved-svg/pilot-libs?rev=ef8b3bda5f2d76a16c37c0621604fbe972e3b747)",
  "log",
  "symphonia",
  "thiserror 2.0.21",
@@ -1364,17 +1364,17 @@ dependencies = [
 [[package]]
 name = "craft-cfb"
 version = "0.1.0"
-source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=513cb5f04229208f931ecfe55cae342ef6447601#513cb5f04229208f931ecfe55cae342ef6447601"
+source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=466380e80d6c9ed34d78bb3453eaef5fc8e6dd26#466380e80d6c9ed34d78bb3453eaef5fc8e6dd26"
 
 [[package]]
 name = "craft-codepage"
 version = "0.1.0"
-source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=19a31284c3b901558998d2611b945a0141718f0a#19a31284c3b901558998d2611b945a0141718f0a"
+source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=d554b1503855aafe909f8dfdf76c1bded436fd9a#d554b1503855aafe909f8dfdf76c1bded436fd9a"
 
 [[package]]
 name = "craft-csv"
 version = "0.1.0"
-source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=19a31284c3b901558998d2611b945a0141718f0a#19a31284c3b901558998d2611b945a0141718f0a"
+source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=d554b1503855aafe909f8dfdf76c1bded436fd9a#d554b1503855aafe909f8dfdf76c1bded436fd9a"
 dependencies = [
  "thiserror 2.0.21",
 ]
@@ -1382,7 +1382,7 @@ dependencies = [
 [[package]]
 name = "craft-gif"
 version = "0.1.0"
-source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=19a31284c3b901558998d2611b945a0141718f0a#19a31284c3b901558998d2611b945a0141718f0a"
+source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=d554b1503855aafe909f8dfdf76c1bded436fd9a#d554b1503855aafe909f8dfdf76c1bded436fd9a"
 dependencies = [
  "gif",
 ]
@@ -1390,15 +1390,15 @@ dependencies = [
 [[package]]
 name = "craft-html"
 version = "0.1.0"
-source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=19a31284c3b901558998d2611b945a0141718f0a#19a31284c3b901558998d2611b945a0141718f0a"
+source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=d554b1503855aafe909f8dfdf76c1bded436fd9a#d554b1503855aafe909f8dfdf76c1bded436fd9a"
 
 [[package]]
 name = "craft-image-codecs"
 version = "0.1.0"
-source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=6eec4e7b049ac5b9d94f65a3b7c59ad421d2968e#6eec4e7b049ac5b9d94f65a3b7c59ad421d2968e"
+source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=618521a0b248b4698770d3b98c617d403649bc53#618521a0b248b4698770d3b98c617d403649bc53"
 dependencies = [
- "craft-jpeg 0.1.0 (git+https://github.com/vijaysamved-svg/pilot-libs?rev=6eec4e7b049ac5b9d94f65a3b7c59ad421d2968e)",
- "craft-metadata 0.1.0 (git+https://github.com/vijaysamved-svg/pilot-libs?rev=6eec4e7b049ac5b9d94f65a3b7c59ad421d2968e)",
+ "craft-jpeg 0.1.0 (git+https://github.com/vijaysamved-svg/pilot-libs?rev=618521a0b248b4698770d3b98c617d403649bc53)",
+ "craft-metadata 0.1.0 (git+https://github.com/vijaysamved-svg/pilot-libs?rev=618521a0b248b4698770d3b98c617d403649bc53)",
  "crc32fast",
  "exr",
  "flate2",
@@ -1420,10 +1420,10 @@ dependencies = [
 [[package]]
 name = "craft-image-codecs"
 version = "0.1.0"
-source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=19a31284c3b901558998d2611b945a0141718f0a#19a31284c3b901558998d2611b945a0141718f0a"
+source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=d554b1503855aafe909f8dfdf76c1bded436fd9a#d554b1503855aafe909f8dfdf76c1bded436fd9a"
 dependencies = [
- "craft-jpeg 0.1.0 (git+https://github.com/vijaysamved-svg/pilot-libs?rev=19a31284c3b901558998d2611b945a0141718f0a)",
- "craft-metadata 0.1.0 (git+https://github.com/vijaysamved-svg/pilot-libs?rev=19a31284c3b901558998d2611b945a0141718f0a)",
+ "craft-jpeg 0.1.0 (git+https://github.com/vijaysamved-svg/pilot-libs?rev=d554b1503855aafe909f8dfdf76c1bded436fd9a)",
+ "craft-metadata 0.1.0 (git+https://github.com/vijaysamved-svg/pilot-libs?rev=d554b1503855aafe909f8dfdf76c1bded436fd9a)",
  "exr",
  "flate2",
  "half",
@@ -1443,7 +1443,7 @@ dependencies = [
 [[package]]
 name = "craft-jpeg"
 version = "0.1.0"
-source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=6eec4e7b049ac5b9d94f65a3b7c59ad421d2968e#6eec4e7b049ac5b9d94f65a3b7c59ad421d2968e"
+source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=618521a0b248b4698770d3b98c617d403649bc53#618521a0b248b4698770d3b98c617d403649bc53"
 dependencies = [
  "thiserror 2.0.21",
 ]
@@ -1451,7 +1451,7 @@ dependencies = [
 [[package]]
 name = "craft-jpeg"
 version = "0.1.0"
-source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=19a31284c3b901558998d2611b945a0141718f0a#19a31284c3b901558998d2611b945a0141718f0a"
+source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=d554b1503855aafe909f8dfdf76c1bded436fd9a#d554b1503855aafe909f8dfdf76c1bded436fd9a"
 dependencies = [
  "thiserror 2.0.21",
 ]
@@ -1459,7 +1459,7 @@ dependencies = [
 [[package]]
 name = "craft-lottie"
 version = "0.1.0"
-source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=1862b8be41e0adfefd70a643e8b142e3ec8613f4#1862b8be41e0adfefd70a643e8b142e3ec8613f4"
+source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=4f0921a0345f0de4af13cda7bd8278550d672537#4f0921a0345f0de4af13cda7bd8278550d672537"
 dependencies = [
  "craft-zip",
  "serde_json",
@@ -1469,7 +1469,7 @@ dependencies = [
 [[package]]
 name = "craft-media"
 version = "0.1.0"
-source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=1e364618d3b954447a34dcf47dc8816098f2dde0#1e364618d3b954447a34dcf47dc8816098f2dde0"
+source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=ef8b3bda5f2d76a16c37c0621604fbe972e3b747#ef8b3bda5f2d76a16c37c0621604fbe972e3b747"
 dependencies = [
  "thiserror 2.0.21",
 ]
@@ -1477,16 +1477,16 @@ dependencies = [
 [[package]]
 name = "craft-media"
 version = "0.1.0"
-source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=9a606c4190faf64bef69284e09d71bc4590cfabf#9a606c4190faf64bef69284e09d71bc4590cfabf"
+source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=29e7e4b0da901cb87685c5e198e6bd81a2c25dff#29e7e4b0da901cb87685c5e198e6bd81a2c25dff"
 
 [[package]]
 name = "craft-metadata"
 version = "0.1.0"
-source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=6eec4e7b049ac5b9d94f65a3b7c59ad421d2968e#6eec4e7b049ac5b9d94f65a3b7c59ad421d2968e"
+source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=618521a0b248b4698770d3b98c617d403649bc53#618521a0b248b4698770d3b98c617d403649bc53"
 dependencies = [
  "brotli-decompressor",
  "chrono",
- "craft-tiff 0.1.0 (git+https://github.com/vijaysamved-svg/pilot-libs?rev=6eec4e7b049ac5b9d94f65a3b7c59ad421d2968e)",
+ "craft-tiff 0.1.0 (git+https://github.com/vijaysamved-svg/pilot-libs?rev=618521a0b248b4698770d3b98c617d403649bc53)",
  "quick-xml 0.41.0",
  "serde",
 ]
@@ -1494,11 +1494,11 @@ dependencies = [
 [[package]]
 name = "craft-metadata"
 version = "0.1.0"
-source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=19a31284c3b901558998d2611b945a0141718f0a#19a31284c3b901558998d2611b945a0141718f0a"
+source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=d554b1503855aafe909f8dfdf76c1bded436fd9a#d554b1503855aafe909f8dfdf76c1bded436fd9a"
 dependencies = [
  "brotli-decompressor",
  "chrono",
- "craft-tiff 0.1.0 (git+https://github.com/vijaysamved-svg/pilot-libs?rev=19a31284c3b901558998d2611b945a0141718f0a)",
+ "craft-tiff 0.1.0 (git+https://github.com/vijaysamved-svg/pilot-libs?rev=d554b1503855aafe909f8dfdf76c1bded436fd9a)",
  "quick-xml 0.41.0",
  "serde",
 ]
@@ -1506,7 +1506,7 @@ dependencies = [
 [[package]]
 name = "craft-mime"
 version = "0.1.0"
-source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=19a31284c3b901558998d2611b945a0141718f0a#19a31284c3b901558998d2611b945a0141718f0a"
+source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=d554b1503855aafe909f8dfdf76c1bded436fd9a#d554b1503855aafe909f8dfdf76c1bded436fd9a"
 dependencies = [
  "chrono",
  "craft-codepage",
@@ -1516,7 +1516,7 @@ dependencies = [
 [[package]]
 name = "craft-nightly"
 version = "0.1.0"
-source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=551a42b765aacfde85b4426d293262d2e3dbbf3f#551a42b765aacfde85b4426d293262d2e3dbbf3f"
+source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=37857a55b41db4a63cb934e4bda4da4ab94ff943#37857a55b41db4a63cb934e4bda4da4ab94ff943"
 dependencies = [
  "winsafe",
 ]
@@ -1524,14 +1524,14 @@ dependencies = [
 [[package]]
 name = "craft-palette"
 version = "0.1.0"
-source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=d5f39271f768cf19ff7fdce6330aad94bcc61388#d5f39271f768cf19ff7fdce6330aad94bcc61388"
+source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=46733834c29e16fbec73fc47d2b8eaef849f729b#46733834c29e16fbec73fc47d2b8eaef849f729b"
 
 [[package]]
 name = "craft-svg"
 version = "0.1.0"
-source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=8b023862293f368b3a04e343cc65844c50e7c639#8b023862293f368b3a04e343cc65844c50e7c639"
+source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=0a20b7f8e30d96d12278cca12de3b92121f237e5#0a20b7f8e30d96d12278cca12de3b92121f237e5"
 dependencies = [
- "craft-xml 0.1.0 (git+https://github.com/vijaysamved-svg/pilot-libs?rev=8b023862293f368b3a04e343cc65844c50e7c639)",
+ "craft-xml 0.1.0 (git+https://github.com/vijaysamved-svg/pilot-libs?rev=0a20b7f8e30d96d12278cca12de3b92121f237e5)",
  "flate2",
  "kurbo",
  "quick-xml 0.41.0",
@@ -1542,7 +1542,7 @@ dependencies = [
 [[package]]
 name = "craft-text"
 version = "0.1.0"
-source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=19a31284c3b901558998d2611b945a0141718f0a#19a31284c3b901558998d2611b945a0141718f0a"
+source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=d554b1503855aafe909f8dfdf76c1bded436fd9a#d554b1503855aafe909f8dfdf76c1bded436fd9a"
 dependencies = [
  "unicode-bidi",
  "unicode-bidi-mirroring",
@@ -1551,7 +1551,7 @@ dependencies = [
 [[package]]
 name = "craft-tiff"
 version = "0.1.0"
-source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=6eec4e7b049ac5b9d94f65a3b7c59ad421d2968e#6eec4e7b049ac5b9d94f65a3b7c59ad421d2968e"
+source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=618521a0b248b4698770d3b98c617d403649bc53#618521a0b248b4698770d3b98c617d403649bc53"
 dependencies = [
  "serde",
  "thiserror 2.0.21",
@@ -1560,7 +1560,7 @@ dependencies = [
 [[package]]
 name = "craft-tiff"
 version = "0.1.0"
-source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=19a31284c3b901558998d2611b945a0141718f0a#19a31284c3b901558998d2611b945a0141718f0a"
+source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=d554b1503855aafe909f8dfdf76c1bded436fd9a#d554b1503855aafe909f8dfdf76c1bded436fd9a"
 dependencies = [
  "serde",
  "thiserror 2.0.21",
@@ -1569,7 +1569,7 @@ dependencies = [
 [[package]]
 name = "craft-update"
 version = "0.1.0"
-source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=f749c88715c4408cfd76889ba1f39e8a8774024a#f749c88715c4408cfd76889ba1f39e8a8774024a"
+source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=439f04331efea372d4866c4724719c9bbc461513#439f04331efea372d4866c4724719c9bbc461513"
 dependencies = [
  "chrono",
  "dunce",
@@ -1594,9 +1594,9 @@ dependencies = [
 [[package]]
 name = "craft-video"
 version = "0.1.0"
-source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=9a606c4190faf64bef69284e09d71bc4590cfabf#9a606c4190faf64bef69284e09d71bc4590cfabf"
+source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=29e7e4b0da901cb87685c5e198e6bd81a2c25dff#29e7e4b0da901cb87685c5e198e6bd81a2c25dff"
 dependencies = [
- "craft-media 0.1.0 (git+https://github.com/vijaysamved-svg/pilot-libs?rev=9a606c4190faf64bef69284e09d71bc4590cfabf)",
+ "craft-media 0.1.0 (git+https://github.com/vijaysamved-svg/pilot-libs?rev=29e7e4b0da901cb87685c5e198e6bd81a2c25dff)",
  "miniz_oxide 0.8.9",
  "thiserror 2.0.21",
 ]
@@ -1604,7 +1604,7 @@ dependencies = [
 [[package]]
 name = "craft-webp"
 version = "0.1.0"
-source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=2ec22e928a9f25516150128b1232a3e82930bbe3#2ec22e928a9f25516150128b1232a3e82930bbe3"
+source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=340d4ea5e587f9a20e1924c6811b839e069319fa#340d4ea5e587f9a20e1924c6811b839e069319fa"
 dependencies = [
  "thiserror 2.0.21",
 ]
@@ -1612,9 +1612,9 @@ dependencies = [
 [[package]]
 name = "craft-xfl"
 version = "0.1.0"
-source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=513cb5f04229208f931ecfe55cae342ef6447601#513cb5f04229208f931ecfe55cae342ef6447601"
+source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=466380e80d6c9ed34d78bb3453eaef5fc8e6dd26#466380e80d6c9ed34d78bb3453eaef5fc8e6dd26"
 dependencies = [
- "craft-xml 0.1.0 (git+https://github.com/vijaysamved-svg/pilot-libs?rev=513cb5f04229208f931ecfe55cae342ef6447601)",
+ "craft-xml 0.1.0 (git+https://github.com/vijaysamved-svg/pilot-libs?rev=466380e80d6c9ed34d78bb3453eaef5fc8e6dd26)",
  "miniz_oxide 0.8.9",
  "thiserror 2.0.21",
 ]
@@ -1622,7 +1622,7 @@ dependencies = [
 [[package]]
 name = "craft-xml"
 version = "0.1.0"
-source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=513cb5f04229208f931ecfe55cae342ef6447601#513cb5f04229208f931ecfe55cae342ef6447601"
+source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=466380e80d6c9ed34d78bb3453eaef5fc8e6dd26#466380e80d6c9ed34d78bb3453eaef5fc8e6dd26"
 dependencies = [
  "quick-xml 0.41.0",
  "serde",
@@ -1632,7 +1632,7 @@ dependencies = [
 [[package]]
 name = "craft-xml"
 version = "0.1.0"
-source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=8b023862293f368b3a04e343cc65844c50e7c639#8b023862293f368b3a04e343cc65844c50e7c639"
+source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=0a20b7f8e30d96d12278cca12de3b92121f237e5#0a20b7f8e30d96d12278cca12de3b92121f237e5"
 dependencies = [
  "quick-xml 0.41.0",
  "serde",
@@ -1642,7 +1642,7 @@ dependencies = [
 [[package]]
 name = "craft-xml"
 version = "0.1.0"
-source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=1e364618d3b954447a34dcf47dc8816098f2dde0#1e364618d3b954447a34dcf47dc8816098f2dde0"
+source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=ef8b3bda5f2d76a16c37c0621604fbe972e3b747#ef8b3bda5f2d76a16c37c0621604fbe972e3b747"
 dependencies = [
  "quick-xml 0.41.0",
  "serde",
@@ -1652,7 +1652,7 @@ dependencies = [
 [[package]]
 name = "craft-zip"
 version = "0.1.0"
-source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=1862b8be41e0adfefd70a643e8b142e3ec8613f4#1862b8be41e0adfefd70a643e8b142e3ec8613f4"
+source = "git+https://github.com/vijaysamved-svg/pilot-libs?rev=4f0921a0345f0de4af13cda7bd8278550d672537#4f0921a0345f0de4af13cda7bd8278550d672537"
 dependencies = [
  "flate2",
  "thiserror 2.0.21",
